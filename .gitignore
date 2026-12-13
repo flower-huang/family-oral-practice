@@ -1,0 +1,9 @@
+/records/
+/learning/history/
+/learning/scenes/
+/learning/patterns/
+/.workbuddy/
+/.env
+*.m4a
+*.mp3
+*.wav
